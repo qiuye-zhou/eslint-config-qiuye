@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-qiuye",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "A comprehensive ESLint configuration for JavaScript, TypeScript, JSX, TSX, and Vue projects",
   "main": "eslint.config.js",
   "exports": {
@@ -27,31 +27,31 @@
   "license": "MIT",
   "type": "module",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "lint": "eslint --fix .",
-    "publish:npm": "node scripts/publish.js"
+    "publish:npm": "node script/publish.js"
   },
   "peerDependencies": {
-    "eslint": "^9.0.0"
+    "eslint": "^10.0.0"
   },
   "dependencies": {
-    "@eslint/js": "^9.35.0",
-    "@typescript-eslint/eslint-plugin": "^8.43.0",
-    "@typescript-eslint/parser": "^8.43.0",
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-unicorn": "^61.0.2",
-    "eslint-plugin-vue": "^10.4.0",
-    "globals": "^15.12.0",
-    "vue-eslint-parser": "^10.2.0"
+    "eslint-plugin-unicorn": "^80.0.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "vue-eslint-parser": "^10.5.1"
   },
   "devDependencies": {
-    "eslint": "^9.35.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "typescript": "^5.9.2",
-    "vue": "^3.5.21"
+    "eslint": "^10.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "~6.0.3",
+    "vue": "^3.5.47"
   },
   "files": [
     "eslint.config.js",

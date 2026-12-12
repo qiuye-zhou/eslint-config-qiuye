@@ -5,7 +5,7 @@
 ## 特性
 
 - ✅ 支持 JavaScript、TypeScript、JSX、TSX、Vue 文件
-- ✅ 使用 ESLint 9 Flat Config 格式
+- ✅ 使用 ESLint 10 Flat Config 格式
 - ✅ 向后兼容旧版本 ESLint 配置
 - ✅ 包含代码质量、格式化和最佳实践规则
 - ✅ 支持 TypeScript 和 Vue 3
@@ -26,7 +26,7 @@ pnpm add -D eslint-config-qiuye
 
 ## 使用方法
 
-### ESLint 9+ (推荐)
+### ESLint 10+ (推荐)
 
 在你的 `eslint.config.js` 文件中：
 
@@ -103,5 +103,5 @@ export default [
 
 ## 版本要求
 
-- Node.js >= 18.0.0
-- ESLint >= 9.0.0
+- Node.js >= 22.13.0
+- ESLint >= 10.0.0
