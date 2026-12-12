@@ -1,5 +1,8 @@
 import { execSync } from 'node:child_process'
+import { readFileSync } from 'node:fs'
 import readline from 'node:readline'
+
+const { version: currentVersion } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'))
 
 const rl = readline.createInterface({
   input: process.stdin,
@@ -41,8 +44,12 @@ async function publish() {
       process.exit(1)
     }
 
-    console.log(`📝 更新版本号到 ${version}...`)
-    execSync(`npm version ${version}`, { stdio: 'inherit' })
+    if (version === currentVersion) {
+      console.log(`📝 当前版本已是 ${version}，跳过版本号更新`)
+    } else {
+      console.log(`📝 更新版本号到 ${version}...`)
+      execSync(`npm version ${version}`, { stdio: 'inherit' })
+    }
 
     console.log('🚀 发布到npm...')
     execSync('npm publish --access=public', { stdio: 'inherit' })
